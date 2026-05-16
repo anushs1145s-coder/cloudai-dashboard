@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CloudAI - AI Cloud Cost Optimization</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" href="assets/images/favicon.png">
+
+  <!-- CSS FILES -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND GLOW -->
+
+  <div class="background-glow glow-1"></div>
+  <div class="background-glow glow-2"></div>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <div class="logo">
+      ☁ CloudAI
+    </div>
+
+    <ul class="nav-links">
+
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#dashboard">Dashboard</a></li>
+      <li><a href="#analytics">Analytics</a></li>
+
+    </ul>
+
+    <a href="dashboard.html">
+
+      <button class="nav-btn">
+        Explore Dashboard
+      </button>
+
+    </a>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero" id="home">
+
+    <!-- LEFT -->
+
+    <div class="hero-left">
+
+      <div class="hero-badge">
+        🚀 AI Powered Cloud Analytics Platform
+      </div>
+
+      <h1>
+        Reduce Cloud Costs <br>
+        With <span>Intelligent Automation</span>
+      </h1>
+
+      <p class="hero-description">
+
+        CloudAI continuously monitors infrastructure,
+        identifies cost leaks, predicts cloud usage,
+        and recommends optimization strategies in real time.
+
+      </p>
+
+      <!-- BUTTONS -->
+
+      <div class="hero-buttons">
+
+        <a href="dashboard.html">
+
+          <button class="primary-btn">
+            Explore Dashboard
+          </button>
+
+        </a>
+
+        <button class="secondary-btn">
+          Watch Demo
+        </button>
+
+      </div>
+
+      <!-- TRUST -->
+
+      <div class="hero-trust">
+
+        <div class="trust-item">
+          ✔ Enterprise Security
+        </div>
+
+        <div class="trust-item">
+          ✔ AI Optimization
+        </div>
+
+        <div class="trust-item">
+          ✔ Multi-Cloud Support
+        </div>
+
+      </div>
+
+      <!-- STATS -->
+
+      <div class="hero-stats">
+
+        <div class="stat-card">
+
+          <h2>$24K</h2>
+
+          <p>
+            Monthly Savings
+          </p>
+
+        </div>
+
+        <div class="stat-card">
+
+          <h2>98%</h2>
+
+          <p>
+            Optimization Score
+          </p>
+
+        </div>
+
+        <div class="stat-card">
+
+          <h2>120+</h2>
+
+          <p>
+            Servers Managed
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="hero-right">
+
+      <div class="dashboard-preview">
+
+        <!-- CARD -->
+
+        <div class="preview-card">
+
+          <span class="card-label">
+            Cloud Usage
+          </span>
+
+          <h2>75%</h2>
+
+          <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+          </div>
+
+          <p>
+            Infrastructure Optimized
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="preview-card">
+
+          <span class="card-label">
+            Monthly Savings
+          </span>
+
+          <h2>$4,500</h2>
+
+          <p>
+            AI detected unnecessary spending
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="preview-card">
+
+          <span class="card-label">
+            AI Recommendations
+          </span>
+
+          <h2>12</h2>
+
+          <p>
+            Active optimization insights
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- LIVE STATS BAR -->
+
+  <section class="live-bar">
+
+    <div class="live-item">
+      <h2>₹1.2L+</h2>
+      <p>Annual Savings</p>
+    </div>
+
+    <div class="live-item">
+      <h2>2,500+</h2>
+      <p>Cloud Users</p>
+    </div>
+
+    <div class="live-item">
+      <h2>99.9%</h2>
+      <p>Platform Uptime</p>
+    </div>
+
+    <div class="live-item">
+      <h2>24/7</h2>
+      <p>AI Monitoring</p>
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="features-section" id="features">
+
+    <div class="section-title">
+
+      <p class="section-tag">
+        FEATURES
+      </p>
+
+      <h2>
+        Powerful AI Optimization Engine
+      </h2>
+
+      <p>
+        Intelligent automation designed for modern cloud infrastructure.
+      </p>
+
+    </div>
+
+    <div class="features-grid">
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">
+          ☁️
+        </div>
+
+        <h3>
+          Multi-Cloud Monitoring
+        </h3>
+
+        <p>
+          Monitor AWS, Azure and Google Cloud from one centralized dashboard.
+        </p>
+
+      </div>
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">
+          🤖
+        </div>
+
+        <h3>
+          AI Recommendations
+        </h3>
+
+        <p>
+          Receive automated cloud optimization suggestions using AI analysis.
+        </p>
+
+      </div>
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">
+          📊
+        </div>
+
+        <h3>
+          Real-Time Analytics
+        </h3>
+
+        <p>
+          Analyze cloud usage trends with interactive dashboards and charts.
+        </p>
+
+      </div>
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">
+          🔐
+        </div>
+
+        <h3>
+          Security Monitoring
+        </h3>
+
+        <p>
+          Detect security risks and infrastructure vulnerabilities instantly.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- AI RECOMMENDATIONS -->
+
+  <section class="recommendations-section" id="dashboard">
+
+    <!-- LEFT -->
+
+    <div class="recommendations-left">
+
+      <div class="section-title-left">
+
+        <p class="section-tag">
+          AI RECOMMENDATIONS
+        </p>
+
+        <h2>
+          Intelligent Infrastructure Insights
+        </h2>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="recommendation-card">
+
+        <div>
+
+          <h3>
+            Terminate Idle EC2 Instances
+          </h3>
+
+          <p>
+            6 unused instances detected for over 24 hours.
+          </p>
+
+        </div>
+
+        <span>
+          Save ₹12,430
+        </span>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="recommendation-card">
+
+        <div>
+
+          <h3>
+            Optimize Storage Tier
+          </h3>
+
+          <p>
+            Shift inactive storage into low-cost cold storage.
+          </p>
+
+        </div>
+
+        <span>
+          Save ₹8,750
+        </span>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="recommendation-card">
+
+        <div>
+
+          <h3>
+            Auto Scale Resources
+          </h3>
+
+          <p>
+            AI detected traffic spikes during peak business hours.
+          </p>
+
+        </div>
+
+        <span>
+          Improve Performance
+        </span>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="optimization-card">
+
+      <h2>
+        Optimization Score
+      </h2>
+
+      <div class="optimization-circle">
+
+        <div class="circle-content">
+
+          <h1>87%</h1>
+
+          <p>
+            Efficiency
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- BARS -->
+
+      <div class="progress-group">
+
+        <div class="progress-item">
+
+          <span>Cost Efficiency</span>
+
+          <div class="line-bar">
+            <div class="line-fill efficiency"></div>
+          </div>
+
+        </div>
+
+        <div class="progress-item">
+
+          <span>Performance</span>
+
+          <div class="line-bar">
+            <div class="line-fill performance"></div>
+          </div>
+
+        </div>
+
+        <div class="progress-item">
+
+          <span>Security</span>
+
+          <div class="line-bar">
+            <div class="line-fill security"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ANALYTICS -->
+
+  <section class="analytics-section" id="analytics">
+
+    <div class="analytics-header">
+
+      <p class="section-tag">
+        ANALYTICS
+      </p>
+
+      <h2>
+        Real-Time Cloud Intelligence
+      </h2>
+
+      <p>
+        Interactive analytics powered by AI-driven cloud monitoring.
+      </p>
+
+    </div>
+
+    <!-- CHARTS -->
+
+    <div class="charts-grid">
+
+      <!-- CHART -->
+
+      <div class="chart-card">
+
+        <h3>
+          Monthly Cost Trend
+        </h3>
+
+        <canvas id="costChart"></canvas>
+
+      </div>
+
+      <!-- CHART -->
+
+      <div class="chart-card">
+
+        <h3>
+          Resource Usage
+        </h3>
+
+        <canvas id="usageChart"></canvas>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA SECTION -->
+
+  <section class="cta-section">
+
+    <div class="cta-content">
+
+      <p class="section-tag">
+        GET STARTED
+      </p>
+
+      <h2>
+        Start Optimizing Your Cloud Infrastructure Today
+      </h2>
+
+      <p>
+        Join modern businesses using AI to reduce cloud spending and improve infrastructure performance.
+      </p>
+
+      <a href="dashboard.html">
+
+        <button class="primary-btn">
+          Launch Dashboard
+        </button>
+
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="footer-top">
+
+      <!-- BRAND -->
+
+      <div class="footer-brand">
+
+        <h2>
+          ☁ CloudAI
+        </h2>
+
+        <p>
+          AI-powered cloud optimization platform for modern infrastructure management.
+        </p>
+
+      </div>
+
+      <!-- LINKS -->
+
+      <div class="footer-links">
+
+        <h3>
+          Quick Links
+        </h3>
+
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#analytics">Analytics</a>
+
+      </div>
+
+      <!-- TECH -->
+
+      <div class="footer-links">
+
+        <h3>
+          Technologies
+        </h3>
+
+        <a href="#">HTML5</a>
+        <a href="#">CSS3</a>
+        <a href="#">JavaScript</a>
+        <a href="#">Chart.js</a>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p>
+        Built by Anush S • AI Cloud Analytics Platform
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script src="js/main.js"></script>
+  <script src="js/charts.js"></script>
+
+</body>
+
+</html>

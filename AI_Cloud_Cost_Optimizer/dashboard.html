@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CloudAI Dashboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND GLOW -->
+
+  <div class="background-glow glow-1"></div>
+  <div class="background-glow glow-2"></div>
+
+  <!-- DASHBOARD LAYOUT -->
+
+  <div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+      <div class="sidebar-logo">
+        ☁ CloudAI
+      </div>
+
+      <ul class="sidebar-links">
+
+        <li class="active"
+            onclick="showSection('overview', this)">
+          Overview
+        </li>
+
+        <li onclick="showSection('analytics', this)">
+          Analytics
+        </li>
+
+        <li onclick="showSection('insights', this)">
+          AI Insights
+        </li>
+
+        <li onclick="showSection('usage', this)">
+          Cloud Usage
+        </li>
+
+        <li onclick="showSection('security', this)">
+          Security
+        </li>
+
+        <li onclick="showSection('settings', this)">
+          Settings
+        </li>
+
+      </ul>
+
+      <a href="index.html">
+
+        <button class="sidebar-btn">
+          ← Back To Home
+        </button>
+
+      </a>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="dashboard-main">
+
+      <!-- HEADER -->
+
+      <div class="dashboard-header-bar">
+
+        <div>
+
+          <h2>
+            Welcome Back, Cloud User 👋
+          </h2>
+
+          <p>
+            Monitor infrastructure performance and optimize cloud expenses using AI insights.
+          </p>
+
+        </div>
+
+        <div class="header-actions">
+
+          <div class="status-pill">
+            ● AI Monitoring Active
+          </div>
+
+          <button class="nav-btn">
+            Generate AI Report
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- OVERVIEW -->
+
+      <section id="overview" class="dashboard-section active-section">
+
+        <div class="dashboard-stats">
+
+          <div class="dashboard-card">
+
+            <div class="card-top">
+
+              <span>Total Cost</span>
+
+              <span class="card-badge positive">
+                +12%
+              </span>
+
+            </div>
+
+            <h2>$24,560</h2>
+
+            <p>
+              Current monthly infrastructure spending
+            </p>
+
+          </div>
+
+          <div class="dashboard-card">
+
+            <div class="card-top">
+
+              <span>Savings</span>
+
+              <span class="card-badge positive">
+                AI Optimized
+              </span>
+
+            </div>
+
+            <h2>$8,430</h2>
+
+            <p>
+              Estimated savings from recommendations
+            </p>
+
+          </div>
+
+          <div class="dashboard-card">
+
+            <div class="card-top">
+
+              <span>Optimization</span>
+
+              <span class="card-badge positive">
+                Excellent
+              </span>
+
+            </div>
+
+            <h2>87%</h2>
+
+            <p>
+              Overall cloud efficiency score
+            </p>
+
+          </div>
+
+          <div class="dashboard-card">
+
+            <div class="card-top">
+
+              <span>Servers</span>
+
+              <span class="card-badge warning">
+                Idle 6
+              </span>
+
+            </div>
+
+            <h2>142</h2>
+
+            <p>
+              Active compute instances running
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- ACTIVITY -->
+
+        <div class="activity-section">
+
+          <h2>
+            Recent AI Activity
+          </h2>
+
+          <table class="activity-table">
+
+            <thead>
+
+              <tr>
+
+                <th>Service</th>
+                <th>Status</th>
+                <th>Region</th>
+                <th>Estimated Savings</th>
+
+              </tr>
+
+            </thead>
+
+            <tbody>
+
+              <tr>
+
+                <td>EC2 Compute</td>
+                <td>Optimized</td>
+                <td>US-East</td>
+                <td>$1,250</td>
+
+              </tr>
+
+              <tr>
+
+                <td>Cloud Storage</td>
+                <td>Reduced</td>
+                <td>Asia</td>
+                <td>$820</td>
+
+              </tr>
+
+              <tr>
+
+                <td>Database Cluster</td>
+                <td>Monitoring</td>
+                <td>Europe</td>
+                <td>$430</td>
+
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+      <!-- ANALYTICS -->
+
+      <section id="analytics" class="dashboard-section">
+
+        <div class="dashboard-chart-grid">
+
+          <div class="dashboard-chart-card">
+
+            <h3>
+              Monthly Cloud Spending
+            </h3>
+
+            <canvas id="dashboardCostChart"></canvas>
+
+          </div>
+
+          <div class="dashboard-chart-card">
+
+            <h3>
+              Resource Distribution
+            </h3>
+
+            <canvas id="dashboardUsageChart"></canvas>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- AI INSIGHTS -->
+
+      <section id="insights" class="dashboard-section">
+
+        <div class="ai-insights">
+
+          <div class="insight-card">
+
+            <h3>
+              Idle Resource Detection
+            </h3>
+
+            <p>
+              AI identified unused EC2 instances that can significantly reduce monthly costs.
+            </p>
+
+          </div>
+
+          <div class="insight-card">
+
+            <h3>
+              Storage Optimization
+            </h3>
+
+            <p>
+              Move inactive storage to cold storage tiers and reduce infrastructure costs.
+            </p>
+
+          </div>
+
+          <div class="insight-card">
+
+            <h3>
+              Performance Scaling
+            </h3>
+
+            <p>
+              CPU spikes detected during peak traffic. Auto-scaling recommended.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- CLOUD USAGE -->
+
+      <section id="usage" class="dashboard-section">
+
+        <div class="providers-grid">
+
+          <div class="provider-card">
+
+            <h3>AWS</h3>
+
+            <p>
+              72 Active Services
+            </p>
+
+            <span>
+              Healthy Infrastructure
+            </span>
+
+          </div>
+
+          <div class="provider-card">
+
+            <h3>Microsoft Azure</h3>
+
+            <p>
+              48 Active Services
+            </p>
+
+            <span>
+              Stable Performance
+            </span>
+
+          </div>
+
+          <div class="provider-card">
+
+            <h3>Google Cloud</h3>
+
+            <p>
+              35 Active Services
+            </p>
+
+            <span>
+              Optimized Usage
+            </span>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- SECURITY -->
+
+      <section id="security" class="dashboard-section">
+
+        <div class="ai-insights">
+
+          <div class="insight-card">
+
+            <h3>
+              Public Bucket Alert
+            </h3>
+
+            <p>
+              3 publicly accessible cloud storage buckets detected.
+            </p>
+
+          </div>
+
+          <div class="insight-card">
+
+            <h3>
+              Firewall Monitoring
+            </h3>
+
+            <p>
+              Firewall configurations updated successfully across all regions.
+            </p>
+
+          </div>
+
+          <div class="insight-card">
+
+            <h3>
+              Threat Detection
+            </h3>
+
+            <p>
+              No active threats detected in the current cloud infrastructure.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- SETTINGS -->
+
+      <section id="settings" class="dashboard-section">
+
+        <div class="dashboard-card">
+
+          <h2>
+            Dashboard Preferences
+          </h2>
+
+          <p>
+            Theme Mode: Dark
+          </p>
+
+          <p>
+            Notifications: Enabled
+          </p>
+
+          <p>
+            AI Automation: Active
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- HERO BANNER MOVED TO BOTTOM -->
+
+      <div class="dashboard-hero-banner">
+
+        <div class="banner-left">
+
+          <span class="banner-tag">
+            AI Optimization Engine
+          </span>
+
+          <h1>
+            Reduce Cloud Costs With Intelligent Automation
+          </h1>
+
+          <p>
+            CloudAI continuously analyzes your infrastructure and recommends cost-saving improvements in real time.
+          </p>
+
+        </div>
+
+        <div class="banner-right">
+
+          <div class="banner-stat">
+
+            <h2>
+              ₹1.2L+
+            </h2>
+
+            <p>
+              Annual Estimated Savings
+            </p>
+
+          </div>
+
+          <div class="banner-stat">
+
+            <h2>
+              87%
+            </h2>
+
+            <p>
+              Optimization Score
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- JS -->
+
+  <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,382 @@
+/* ====================================
+   LARGE TABLETS
+==================================== */
+
+@media(max-width:1200px){
+
+  /* HERO */
+
+  .hero{
+    gap:60px;
+  }
+
+  .hero-left h1{
+    font-size:54px;
+  }
+
+  /* DASHBOARD */
+
+  .dashboard-layout{
+    flex-direction:column;
+  }
+
+  .sidebar{
+    width:100%;
+    height:auto;
+
+    position:relative;
+
+    padding:25px;
+  }
+
+  .sidebar-links{
+    flex-direction:row;
+    flex-wrap:wrap;
+
+    gap:14px;
+  }
+
+  .dashboard-main{
+    padding:35px;
+  }
+
+}
+
+
+
+/* ====================================
+   TABLET RESPONSIVE
+==================================== */
+
+@media(max-width:992px){
+
+  /* NAVBAR */
+
+  .navbar{
+    flex-direction:column;
+
+    gap:25px;
+
+    padding-top:30px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+
+    justify-content:center;
+  }
+
+  /* HERO */
+
+  .hero{
+    flex-direction:column;
+
+    text-align:center;
+
+    padding-top:40px;
+  }
+
+  .hero-left h1{
+    font-size:48px;
+  }
+
+  .hero-description{
+    margin:auto;
+
+    margin-bottom:35px;
+  }
+
+  .hero-buttons{
+    justify-content:center;
+
+    flex-wrap:wrap;
+  }
+
+  .hero-trust{
+    justify-content:center;
+  }
+
+  .hero-stats{
+    justify-content:center;
+
+    flex-wrap:wrap;
+  }
+
+  .dashboard-preview{
+    max-width:650px;
+  }
+
+  /* METRICS */
+
+  .metrics{
+    grid-template-columns:1fr 1fr;
+  }
+
+  /* FEATURES */
+
+  .features-grid{
+    grid-template-columns:1fr;
+  }
+
+  /* RECOMMENDATIONS */
+
+  .recommendations-section{
+    grid-template-columns:1fr;
+  }
+
+  /* CHARTS */
+
+  .charts-grid{
+    grid-template-columns:1fr;
+  }
+
+  /* FOOTER */
+
+  .footer-top{
+    grid-template-columns:1fr 1fr;
+  }
+
+}
+
+
+
+/* ====================================
+   MOBILE RESPONSIVE
+==================================== */
+
+@media(max-width:768px){
+
+  /* BODY */
+
+  body{
+    overflow-x:hidden;
+  }
+
+  /* NAVBAR */
+
+  .navbar{
+    padding:25px 6%;
+  }
+
+  .logo{
+    font-size:26px;
+  }
+
+  .nav-links{
+    gap:16px;
+  }
+
+  .nav-links a{
+    font-size:14px;
+  }
+
+  .nav-btn{
+    width:100%;
+  }
+
+  /* HERO */
+
+  .hero{
+    padding:30px 6%;
+  }
+
+  .hero-left h1{
+    font-size:40px;
+
+    line-height:1.2;
+  }
+
+  .hero-description{
+    font-size:16px;
+
+    line-height:1.8;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+
+    width:100%;
+  }
+
+  .primary-btn,
+  .secondary-btn{
+    width:100%;
+  }
+
+  .hero-trust{
+    flex-direction:column;
+
+    gap:12px;
+  }
+
+  /* STATS */
+
+  .hero-stats{
+    flex-direction:column;
+
+    align-items:center;
+  }
+
+  .stat-card{
+    width:100%;
+
+    max-width:100%;
+  }
+
+  /* PREVIEW */
+
+  .dashboard-preview{
+    padding:20px;
+  }
+
+  .preview-card{
+    padding:24px;
+  }
+
+  /* METRICS */
+
+  .metrics{
+    grid-template-columns:1fr;
+
+    padding:20px 6% 80px;
+  }
+
+  /* FEATURES */
+
+  .features-section{
+    padding:20px 6% 80px;
+  }
+
+  .section-title h2{
+    font-size:34px;
+  }
+
+  .feature-card{
+    padding:28px;
+  }
+
+  /* RECOMMENDATIONS */
+
+  .recommendations-section{
+    padding:20px 6% 80px;
+  }
+
+  .recommendation-card{
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+  }
+
+  /* OPTIMIZATION */
+
+  .optimization-circle{
+    width:180px;
+    height:180px;
+  }
+
+  .circle-content{
+    width:140px;
+    height:140px;
+  }
+
+  .circle-content h1{
+    font-size:34px;
+  }
+
+  /* ANALYTICS */
+
+  .analytics-section{
+    padding:20px 6% 80px;
+  }
+
+  .analytics-header h2{
+    font-size:34px;
+  }
+
+  .chart-card{
+    padding:20px;
+  }
+
+  /* FOOTER */
+
+  .footer{
+    padding:60px 6% 30px;
+  }
+
+  .footer-top{
+    grid-template-columns:1fr;
+
+    gap:35px;
+  }
+
+  /* DASHBOARD */
+
+  .dashboard-main{
+    padding:25px;
+  }
+
+  .dashboard-header-bar{
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+  }
+
+  .dashboard-header-bar h2{
+    font-size:30px;
+  }
+
+  .dashboard-stats{
+    grid-template-columns:1fr;
+  }
+
+  .dashboard-chart-grid{
+    grid-template-columns:1fr;
+  }
+
+  .ai-insights{
+    grid-template-columns:1fr;
+  }
+
+  .providers-grid{
+    grid-template-columns:1fr;
+  }
+
+  .activity-table{
+    display:block;
+
+    overflow-x:auto;
+  }
+
+}
+
+
+
+/* ====================================
+   SMALL MOBILE
+==================================== */
+
+@media(max-width:480px){
+
+  .hero-left h1{
+    font-size:34px;
+  }
+
+  .section-title h2,
+  .analytics-header h2{
+    font-size:28px;
+  }
+
+  .metric-card h2,
+  .dashboard-card h2{
+    font-size:32px;
+  }
+
+  .preview-card h2{
+    font-size:34px;
+  }
+
+}
